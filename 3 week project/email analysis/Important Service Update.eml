@@ -1,0 +1,345 @@
+Delivered-To: njohnsuga@gmail.com
+Received: by 2002:ab3:e242:0:b0:672:912:b236 with SMTP id z2csp953110qnm;
+        Mon, 9 Nov 2026 08:22:16 -0800 (PST)
+X-Received: by 2002:a17:902:e80a:b0:2df:4876:50d9 with SMTP id d9443c01a7336-2ed8379dc53mr48521335ad.18.1794241336161;
+        Mon, 09 Nov 2026 08:22:16 -0800 (PST)
+ARC-Seal: i=1; a=rsa-sha256; t=1794241336; cv=none;
+        d=google.com; s=arc-20260327;
+        b=T1EXjldTkEyNXZQs5WWSa5PZJ2uCUn8aqxpLnsYBko4/xCV895pQtzhowzhC86b+ux
+         zUkI6dTOM/6rcWr5Frxxy1SyVg9vbIZQhU/VS4nQ8Q6cpenr1akah35pAAInc+EDhqRI
+         vDZZRnMUgS/8z3O0g03mYELS/UeMOJCeC+jtoE6P4eBXkhaX3oIkiIkXbJnTKW4GO1A0
+         2uDUB/IHXzE4MzJEsSe3k2pN/Cv17SSVOjVaFVdlHjACS0+4hrWqbF3F+KQbDYZx6dtA
+         qhpy3fu+T2mOvo5NOcEPJ5bPBfh0BK+wYS9grJJPXuQzluYuyDLmJv6ZVuYXSazP4qmp
+         n39g==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20260327;
+        h=feedback-id:reply-to:list-unsubscribe-post:list-unsubscribe
+         :mime-version:subject:message-id:to:from:date:dkim-signature
+         :dkim-signature;
+        bh=pPkJJ7owc94TKKvXo10evzoP1aYzX+fgWbjb3thVg08=;
+        fh=WVxstO28/+9Lg6pBxnsN5eCiWx4CtE6GJ3s/KHq9YbE=;
+        b=aIxqMjL7Lpk/7dvSz3Vm9HrxA6hq7Padwntx6OOraV0ertQKu9h2Xqicr57buqvxKe
+         /aKq+G9prER52+aOr3TWir0XtkK88y22144o1faYXW4rmZNP2iu6eBLU29h++ZXhXGrO
+         +WhLhNCnTZEHXT0t3mswrRY+WZJ/6EZ37UvwU2mydW8owGF64sL2VAsj2iIx7fbsntsI
+         /ADfU9ZlCUwIo3FlXkAJnTPg9Y0IUV7b8Kr1I3pZ8aiU7pAEtf+HW/yNkQEYcvH7w994
+         RAhDczv0pmsL2vm7Ga2J9JDXzkLmEmhsTUs4m1l3xn0d0MrlpnWLyuZHnbczEoVT3FGH
+         0vBg==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=@investnaija.com header.s=4538 header.b=ZMjfH6bP;
+       dkim=pass header.i=@mailb3.zgpm.zcsend.net header.s=k1 header.b="Lg/2efDu";
+       spf=pass (google.com: domain of campaign_899083353+a1.115238f9c37503ae6_v29@zcmp.investnaija.com designates 135.84.83.54 as permitted sender) smtp.mailfrom=campaign_899083353+a1.115238f9c37503ae6_v29@zcmp.investnaija.com;
+       dmarc=pass (p=QUARANTINE sp=QUARANTINE dis=NONE) header.from=investnaija.com
+Return-Path: <campaign_899083353+a1.115238f9c37503ae6_v29@zcmp.investnaija.com>
+Received: from senderb54.zcsend.net (senderb54.zcsend.net. [135.84.83.54])
+        by mx.google.com with ESMTPS id d9443c01a7336-2ed81a80ac3si92568865ad.174.2026.11.09.08.22.15
+        for <njohnsuga@gmail.com>
+        (version=TLS1_3 cipher=TLS_AES_256_GCM_SHA384 bits=256/256);
+        Mon, 09 Nov 2026 08:22:16 -0800 (PST)
+Received-SPF: pass (google.com: domain of campaign_899083353+a1.115238f9c37503ae6_v29@zcmp.investnaija.com designates 135.84.83.54 as permitted sender) client-ip=135.84.83.54;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@investnaija.com header.s=4538 header.b=ZMjfH6bP;
+       dkim=pass header.i=@mailb3.zgpm.zcsend.net header.s=k1 header.b="Lg/2efDu";
+       spf=pass (google.com: domain of campaign_899083353+a1.115238f9c37503ae6_v29@zcmp.investnaija.com designates 135.84.83.54 as permitted sender) smtp.mailfrom=campaign_899083353+a1.115238f9c37503ae6_v29@zcmp.investnaija.com;
+       dmarc=pass (p=QUARANTINE sp=QUARANTINE dis=NONE) header.from=investnaija.com
+Received: from 10.75.159.116 by senderb54.zcsend.net
+	with SMTP id 179424121828247264; Mon, 09 Nov 2026 08:20:18 -0800
+DKIM-Signature: a=rsa-sha256; q=dns/txt; b=ZMjfH6bPsg0VjIydA7GOsIEXvC8Amj63+85gr7eMKkaDFWQaREbAufX5LLXbA8sr2uOuERDyBjJfw9/nGKwoUiL/k/jmwcZlOXpcS+ez7ructSD1F6z5IPi3w/K3VlQplJBHsS4qMet/bELpP0Vp4HqbL1XCR1ef04xexvybfcY=; c=simple/simple; s=4538; d=investnaija.com; v=1; bh=UrXa2se3o9BX4V9gEIpxF83uiN3DTxWhlo/2V2oFuNw=; h=date:date:from:from:to:to:message-id:subject:subject:mime-version:content-type:list-unsubscribe:list-unsubscribe:list-unsubscribe-post:x-csa-complaints;
+DKIM-Signature: a=rsa-sha256; q=dns/txt; b=Lg/2efDu/MCgAm6OnYZS+0pxkWQvddzYYIsTgfIQ5aoDwECo+VnjbGczeuAHosMu2O5l9ZBMHsQ4HkGdeLh556pjUByG5JlzzYdaRBB/gK+oCrIcu7gsRgOY7U6pq18uBfdtsKydjRGi497iIIepsU4FU7S8rIkS+cB1aoQ69L4=; c=simple/simple; s=k1; d=mailb3.zgpm.zcsend.net; v=1; bh=UrXa2se3o9BX4V9gEIpxF83uiN3DTxWhlo/2V2oFuNw=; h=date:date:from:from:to:to:message-id:subject:subject:mime-version:content-type:list-unsubscribe:list-unsubscribe:list-unsubscribe-post:x-csa-complaints;
+Date: Mon, 9 Nov 2026 08:20:18 -0800 (PST)
+From: "InvestNaija By Chapel Hill Denham" <info@investnaija.com>
+To: John-Suga Nyam <njohnsuga@gmail.com>
+Message-ID: <zcb.3za9f1d28a447d616cb696896f792e8f650784f5d4b2b71076d26c01815a3649f3.115238f9c37503ae6.1794241218280@zcmp.investnaija.com>
+Subject: Important Service Update
+MIME-Version: 1.0
+Content-Type: multipart/alternative; 
+	boundary="----=_Part_647235_1752592591.1794241218279"
+List-Unsubscribe: <https://qlitn-zgpm.maillist-manage.com/ua/optout?od=3za9f1d28a447d616cb696896f792e8f650784f5d4b2b71076d26c01815a3649f3&rd=115238f9c37503ae6&sd=115238f9c374f2efd&n=124296e001f57d>,<mailto:leave_899083353+115238f9c37503ae6_115238f9c374f2efd@zcsend.net>
+List-Unsubscribe-Post: List-Unsubscribe=One-Click
+X-CSA-Complaints: csa-complaints@eco.de
+Reply-To: info@investnaija.com
+Feedback-ID: c115238f9c37429df8:z13596ec59:s3zeec570b91bcafaed4a3a40380e42e4ff2c03912d668a45a6a20191bac499abd9
+X-JID: 3za9f1d28a447d616cb696896f792e8f650784f5d4b2b71076d26c01815a3649f3.115238f9c37429df8
+X-campaignid: zohocampaigns.3za9f1d28a447d616cb696896f792e8f650784f5d4b2b71076d26c01815a3649f3.zcb.115238f9c37503ae6.124296e001f57d
+X-Zoho-RID: zohocampaigns.3za9f1d28a447d616cb696896f792e8f650784f5d4b2b71076d26c01815a3649f3.zcb.115238f9c37503ae6.124296e001f57d
+X-Mailer: Zoho Campaigns
+X-Report-Abuse: <Please send a copy of this message along with header to abuse+3za9f1d28a447d616cb696896f792e8f650784f5d4b2b71076d26c01815a3649f3_zcb_115238f9c37503ae6@zohocampaigns.com>, <https://qlitn-zgpm.maillist-manage.com/campaigns/ReportAbuse.zc?od=3za9f1d28a447d616cb696896f792e8f650784f5d4b2b71076d26c01815a3649f3&rd=115238f9c37503ae6&sd=115238f9c374f2efd&n=124296e001f57d>
+
+------=_Part_647235_1752592591.1794241218279
+Content-Type: text/plain;charset="UTF-8"
+Content-Transfer-Encoding: quoted-printable
+
+Important information about a recent security incident and how to stay prot=
+ected.=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=
+=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=
+=CD=8F
+
+Dear John-Suga ,
+
+Following a recent system upgrade, you may experience delays in processing =
+mutual fund subscriptions and redemptions, as well as accessing some other =
+services, including statement requests.
+Please bear with us as our technical team continue to work to resolve the i=
+ssue and restore normal service as quickly as possible.
+We sincerely apologise for any inconvenience this may cause and appreciate =
+your patience.
+=E2=9C=93 Your investments are safe
+
+Need help?
+----------
+If you have any concerns, please reach out to us: Phone:
+02013301777 [ tel:+2342013301777 ]
+Email:
+info@investnaija.com [ mailto:info@investnaija.com ]
+
+Sincerely,
+The InvestNaija by Chapel Hill Denham Team
+Follow InvestNaija
+Facebook [ https://www.facebook.com/in.investnaija ] =C2=B7 X [ https://x.c=
+om/investnaija ] =C2=B7 Instagram [ https://www.instagram.com/investnaija/ =
+] =C2=B7 LinkedIn [ https://www.linkedin.com/showcase/5211063/ ] =C2=B7 Thr=
+eads [ https://www.threads.com/@investnaija ] =C2=B7 YouTube [ https://www.=
+youtube.com/@investnaija ]
+Address: 10, Bankole Oki Street, Ikoyi, Lagos [ https://www.google.com/maps=
+/search/10,+Bankole+Oki,+Street,+Ikoyi,+Lagos ]
+Phone: 070046837862452 , 02013301777
+Contact Support [ https://investnaija.com/contact ] | Privacy [ https://inv=
+estnaija.com/privacy.html ] | Terms [ https://investnaija.com/terms.html ]
+Get the official InvestNaija app Download on the App Store [ https://onelin=
+k.to/k29q6y ]
+Get it on Google Play [ https://onelink.to/k29q6y ] This email was sent by =
+info@investnaija.com [ mailto:info@investnaija.com ] to njohnsuga@gmail.com
+Not interested? Unsubscribe [ https://qlitn-zgpm.maillist-manage.com/ua/opt=
+out?od=3D3za9f1d28a447d616cb696896f792e8f650784f5d4b2b71076d26c01815a3649f3=
+&rd=3D115238f9c37503ae6&sd=3D115238f9c374f2efd&n=3D124296e001f57d ] | Manag=
+e Preferences [ $[LI:SUBSCRIBERPROFILE]$ ] | Update Profile [ $[LI:SUBSCRIB=
+ERPROFILE]$ ]
+
+
+
+------=_Part_647235_1752592591.1794241218279
+Content-Type: text/html;charset="UTF-8"
+Content-Transfer-Encoding: quoted-printable
+
+<html><head><title>Important Service Update</title><meta charset=3D"UTF-8">=
+ <meta content=3D"width=3Ddevice-width, initial-scale=3D1.0" name=3D"viewpo=
+rt">  <meta name=3D"x-apple-disable-message-reformatting"> <meta content=3D=
+"telephone=3Dno, address=3Dno, email=3Dno, date=3Dno" name=3D"format-detect=
+ion"> <meta content=3D"light" name=3D"color-scheme"> <meta content=3D"light=
+" name=3D"supported-color-schemes">    <style type=3D"text/css">   body{mar=
+gin:0;padding:0;width:100% !important;-webkit-text-size-adjust:100%;-ms-tex=
+t-size-adjust:100%;background-color:#eef3f5;}   table{border-collapse:colla=
+pse;mso-table-lspace:0pt;mso-table-rspace:0pt;}   img{border:0;outline:none=
+;text-decoration:none;-ms-interpolation-mode:bicubic;display:block;}   h1,h=
+2{text-wrap:balance;}   a{color:#0b7a7d;}   .btn:hover{background-color:#08=
+6467 !important;}   .link-btn:hover{background-color:#e6f4f4 !important;}  =
+ a:focus-visible{outline:3px solid #f2b705;outline-offset:3px;}   @media on=
+ly screen and (max-width:620px){     .container{width:100% !important;borde=
+r-radius:0 !important;}     .px{padding-left:18px !important;padding-right:=
+18px !important;}     .hero-h1{font-size:24px !important;line-height:30px !=
+important;}     .ret-cell{width:118px !important;padding-right:14px !import=
+ant;}     .ret{font-size:24px !important;line-height:28px !important;}     =
+.top-num{font-size:40px !important;line-height:44px !important;}   } </styl=
+e>    <meta content=3D"text/html;charset=3DUTF-8" http-equiv=3D"Content-Typ=
+e"></head><body class=3D"ze_body" style=3D"margin:0;padding:0;width:100% !i=
+mportant;-webkit-text-size-adjust:100%;-ms-text-size-adjust:100%;background=
+-color:#eef3f5;font-family:Verdana,arial,Helvetica,sans-serif;font-size:13p=
+x;;"><!--[if !mso 9]><!--><span style=3D'font-size:0px;max-width: 0px;max-h=
+eight: 0px;mso-hide:all;display:block;'> Please bear with us as our technic=
+al team continue to work to resolve the issue and restore normal service as=
+ quickly as possible. </span><!--<![endif]--><div style=3D"display:none;fon=
+t-size:1px;line-height:1px;max-height:0;max-width:0;opacity:0;overflow:hidd=
+en;mso-hide:all;"> Important information about a recent security incident a=
+nd how to stay protected.=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=80=87=CD=8F=E2=
+=80=87=CD=8F=E2=80=87=CD=8F </div>  <table border=3D"0" cellpadding=3D"0" c=
+ellspacing=3D"0" role=3D"presentation" style=3D"font-size:100%;border-colla=
+pse:collapse;mso-table-lspace:0pt;mso-table-rspace:0pt;background-color:#ee=
+f3f5;" width=3D"100%"> <tbody><tr> <td align=3D"center" style=3D"padding:24=
+px 10px;">       <table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" cl=
+ass=3D"container" role=3D"presentation" style=3D"font-size:100%;border-coll=
+apse:collapse;mso-table-lspace:0pt;mso-table-rspace:0pt;width:600px;max-wid=
+th:600px;background-color:#ffffff;border-radius:12px;overflow:hidden;" widt=
+h=3D"600">           <tbody><tr>       <td bgcolor=3D"#00868d" class=3D"px"=
+ style=3D"background-color:#00868d;padding:22px 32px 30px 32px;">         <=
+table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentation=
+" style=3D"font-size:100%;border-collapse:collapse;mso-table-lspace:0pt;mso=
+-table-rspace:0pt;" width=3D"100%">           <tbody><tr>             <td a=
+lign=3D"right" style=3D"padding:0 0 26px 0;">               <img align=3D"r=
+ight" alt=3D"InvestNaija" src=3D"https://stratus.campaign-image.com/images/=
+17932710332971_1523219000066544645_zc_v2_1_1523219000086142457.png" style=
+=3D"text-decoration:none;-ms-interpolation-mode:bicubic;outline:none;displa=
+y:block;width:150px;max-width:150px;height:auto;border:0;font-family:'Aveni=
+r Next',Avenir,'Segoe UI',Helvetica,Arial,sans-serif;font-size:20px;font-we=
+ight:bold;color:#ffffff;" width=3D"150">             </td>           </tr> =
+          <tr>             <td style=3D"font-family:'Avenir Next',Avenir,'S=
+egoe UI',Helvetica,Arial,sans-serif;">               <p style=3D"margin:0 0=
+ 8px 0;font-size:12px;line-height:16px;font-weight:bold;letter-spacing:1px;=
+text-transform:uppercase;color:#d4f0ef;"><br></p>             </td>        =
+   </tr>         </tbody></table>       </td>     </tr>           <tr>     =
+  <td class=3D"px" style=3D"padding: 32px 32px 6px; line-height: 25px;">   =
+      <p style=3D"color: rgb(29, 39, 51); font-family: &quot;Avenir Next&qu=
+ot;, Avenir, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif; font-size:=
+ 16px; margin: 0px 0px 16px; font-weight: bold;">Dear <span>John-Suga</span=
+>,</p>         <p style=3D"color: rgb(29, 39, 51); font-family: &quot;Aveni=
+r Next&quot;, Avenir, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif; f=
+ont-size: 16px; margin: 0px 0px 4px; font-weight: bold;"><br></p><p style=
+=3D"margin: 0px 0px 16px;"><span style=3D"font-size: 15px; color: rgb(58, 6=
+8, 80); font-family: &quot;Avenir Next&quot;, Avenir, &quot;Segoe UI&quot;,=
+ Helvetica, Arial, sans-serif;">Following a recent system upgrade, you may =
+experience delays in processing mutual fund subscriptions and redemptions, =
+as well as accessing some other services, including statement requests.</sp=
+an></p><p style=3D"margin: 0px 0px 16px;"><span style=3D"font-size: 15px; c=
+olor: rgb(58, 68, 80); font-family: &quot;Avenir Next&quot;, Avenir, &quot;=
+Segoe UI&quot;, Helvetica, Arial, sans-serif;">Please bear with us as our t=
+echnical team continue to work to resolve the issue and restore normal serv=
+ice as quickly as possible.</span></p>       </td>     </tr>           <tr>=
+       <td class=3D"px" style=3D"padding:0 32px 20px 32px;">         <table=
+ border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentation" sty=
+le=3D"font-size:100%;border-collapse:collapse;mso-table-lspace:0pt;mso-tabl=
+e-rspace:0pt;background-color:#fff8ec;border:1px solid #f0d9a8;border-left:=
+4px solid #d08a1a;border-radius:0 10px 10px 0;" width=3D"100%">           <=
+tbody><tr>             <td style=3D"padding:18px 20px;font-family:'Avenir N=
+ext',Avenir,'Segoe UI',Helvetica,Arial,sans-serif;font-size:14px;line-heigh=
+t:22px;color:#4a3712;">               <p style=3D"margin:0 0 12px 0;font-si=
+ze:15px;font-weight:bold;color:#3d2e0e;"><span data-teams=3D"true">We since=
+rely apologise for any inconvenience this may cause and appreciate your pat=
+ience.</span></p>             </td>           </tr>         </tbody></table=
+>       </td>     </tr>           <tr>       <td class=3D"px" style=3D"padd=
+ing:0 32px 22px 32px;">         <table border=3D"0" cellpadding=3D"0" cells=
+pacing=3D"0" role=3D"presentation" style=3D"font-size:100%;border-collapse:=
+collapse;mso-table-lspace:0pt;mso-table-rspace:0pt;background-color:#e6f4f4=
+;border-radius:10px;" width=3D"100%">           <tbody><tr>             <td=
+ style=3D"padding:18px 20px;font-family:'Avenir Next',Avenir,'Segoe UI',Hel=
+vetica,Arial,sans-serif;font-size:14px;line-height:22px;color:#3a4450;">   =
+            <p style=3D"margin:0 0 6px 0;font-size:15px;font-weight:bold;co=
+lor:#005a60;">=E2=9C=93&nbsp; Your investments are safe</p>             </t=
+d>           </tr>         </tbody></table>       </td>     </tr>          =
+ <tr>       <td class=3D"px" style=3D"padding:0 32px 8px 32px;font-family:'=
+Avenir Next',Avenir,'Segoe UI',Helvetica,Arial,sans-serif;font-size:15px;li=
+ne-height:25px;color:#3a4450;">         <h2 style=3D"text-wrap:balance;marg=
+in:8px 0 10px 0;font-family:'Avenir Next',Avenir,'Segoe UI',Helvetica,Arial=
+,sans-serif;font-size:17px;line-height:23px;font-weight:bold;color:#0f2d4e;=
+">Need help?</h2>         <p style=3D"margin:0 0 6px 0;">If you have any co=
+ncerns, please reach out to us:</p>         <table border=3D"0" cellpadding=
+=3D"0" cellspacing=3D"0" role=3D"presentation" style=3D"font-size:100%;bord=
+er-collapse:collapse;mso-table-lspace:0pt;mso-table-rspace:0pt;margin:0 0 2=
+0px 0;">           <tbody><tr>             <td style=3D"padding:4px 14px 4p=
+x 0;font-family:'Avenir Next',Avenir,'Segoe UI',Helvetica,Arial,sans-serif;=
+font-size:14px;line-height:21px;color:#6b7682;">Phone:</td>             <td=
+ style=3D"padding:4px 0;font-family:'Avenir Next',Avenir,'Segoe UI',Helveti=
+ca,Arial,sans-serif;font-size:15px;line-height:21px;font-weight:bold;"><a h=
+ref=3D"tel:+2342013301777" style=3D"color:#0f2d4e;text-decoration:none;whit=
+e-space:nowrap;" zcurl_name=3D"l_0">0201&nbsp;330&nbsp;1777</a></td>       =
+    </tr>           <tr>             <td style=3D"padding:4px 14px 4px 0;fo=
+nt-family:'Avenir Next',Avenir,'Segoe UI',Helvetica,Arial,sans-serif;font-s=
+ize:14px;line-height:21px;color:#6b7682;">Email:</td>             <td style=
+=3D"padding:4px 0;font-family:'Avenir Next',Avenir,'Segoe UI',Helvetica,Ari=
+al,sans-serif;font-size:15px;line-height:21px;font-weight:bold;"><a href=3D=
+"mailto:info@investnaija.com" style=3D"color:#0f2d4e;text-decoration:underl=
+ine;">info@investnaija.com</a></td></tr></tbody></table><p style=3D"margin:=
+0 0 26px 0;"><br></p>       </td>     </tr>           <tr>       <td class=
+=3D"px" style=3D"padding:0 32px 34px 32px;font-family:'Avenir Next',Avenir,=
+'Segoe UI',Helvetica,Arial,sans-serif;font-size:15px;line-height:24px;color=
+:#3a4450;">         <p style=3D"margin:0 0 2px 0;">Sincerely,</p>         <=
+p style=3D"margin:0;font-weight:bold;color:#1d2733;">The InvestNaija by Cha=
+pel Hill Denham Team</p>       </td>     </tr>           <tr>       <td ali=
+gn=3D"center" bgcolor=3D"#0e7f83" class=3D"px" style=3D"background-color:#0=
+e7f83;padding:28px 32px 26px 32px;font-family:'Avenir Next',Avenir,'Segoe U=
+I',Helvetica,Arial,sans-serif;color:#ffffff;">         <p style=3D"margin:0=
+ 0 4px 0;font-size:11px;line-height:16px;letter-spacing:0.8px;text-transfor=
+m:uppercase;color:#cdeceb;">Follow InvestNaija</p>         <p style=3D"marg=
+in:0 0 22px 0;font-size:13px;line-height:24px;color:#ffffff;"><a href=3D"ht=
+tps://qlitn-zgpm.maillist-manage.com/click/115238f9c37503ae6/115238f9c374f0=
+be0" rel=3D"noopener noreferrer" style=3D"color:#ffffff;text-decoration:non=
+e;font-weight:bold;white-space:nowrap;" target=3D"_blank" zcurl_name=3D"l_2=
+">Facebook</a> <span aria-hidden=3D"true" style=3D"color:#9fd3d1;">&middot;=
+</span> <a href=3D"https://qlitn-zgpm.maillist-manage.com/click/115238f9c37=
+503ae6/115238f9c374f0be1" rel=3D"noopener noreferrer" style=3D"color:#fffff=
+f;text-decoration:none;font-weight:bold;white-space:nowrap;" target=3D"_bla=
+nk" zcurl_name=3D"l_3">X</a> <span aria-hidden=3D"true" style=3D"color:#9fd=
+3d1;">&middot;</span> <a href=3D"https://qlitn-zgpm.maillist-manage.com/cli=
+ck/115238f9c37503ae6/115238f9c374f0be2" rel=3D"noopener noreferrer" style=
+=3D"color:#ffffff;text-decoration:none;font-weight:bold;white-space:nowrap;=
+" target=3D"_blank" zcurl_name=3D"l_4">Instagram</a> <span aria-hidden=3D"t=
+rue" style=3D"color:#9fd3d1;">&middot;</span> <a href=3D"https://qlitn-zgpm=
+.maillist-manage.com/click/115238f9c37503ae6/115238f9c374f0be3" rel=3D"noop=
+ener noreferrer" style=3D"color:#ffffff;text-decoration:none;font-weight:bo=
+ld;white-space:nowrap;" target=3D"_blank" zcurl_name=3D"l_5">LinkedIn</a> <=
+span aria-hidden=3D"true" style=3D"color:#9fd3d1;">&middot;</span> <a href=
+=3D"https://qlitn-zgpm.maillist-manage.com/click/115238f9c37503ae6/115238f9=
+c374f0be4" rel=3D"noopener noreferrer" style=3D"color:#ffffff;text-decorati=
+on:none;font-weight:bold;white-space:nowrap;" target=3D"_blank" zcurl_name=
+=3D"l_6">Threads</a> <span aria-hidden=3D"true" style=3D"color:#9fd3d1;">&m=
+iddot;</span> <a href=3D"https://qlitn-zgpm.maillist-manage.com/click/11523=
+8f9c37503ae6/115238f9c374f0be5" rel=3D"noopener noreferrer" style=3D"color:=
+#ffffff;text-decoration:none;font-weight:bold;white-space:nowrap;" target=
+=3D"_blank" zcurl_name=3D"l_7">YouTube</a></p>         <p style=3D"margin:0=
+ 0 6px 0;font-size:12px;line-height:19px;color:#ffffff;"><strong>Address:</=
+strong> <a href=3D"https://qlitn-zgpm.maillist-manage.com/click/115238f9c37=
+503ae6/115238f9c374f0be6" rel=3D"noopener noreferrer" style=3D"color:#fffff=
+f;text-decoration:underline;" target=3D"_blank" zcurl_name=3D"l_8">10, Bank=
+ole Oki Street, Ikoyi, Lagos</a></p>         <p style=3D"margin:0 0 6px 0;f=
+ont-size:12px;line-height:19px;color:#ffffff;"><strong>Phone:</strong> <spa=
+n style=3D"white-space:nowrap;">0700&nbsp;468&nbsp;3786&nbsp;2452</span>, <=
+span style=3D"white-space:nowrap;">0201&nbsp;330&nbsp;1777</span></p>      =
+   <p style=3D"margin:0 0 20px 0;font-size:12px;line-height:19px;color:#fff=
+fff;">           <a href=3D"https://qlitn-zgpm.maillist-manage.com/click/11=
+5238f9c37503ae6/115238f9c374f0be7" rel=3D"noopener noreferrer" style=3D"col=
+or:#ffffff;text-decoration:underline;" target=3D"_blank" zcurl_name=3D"l_9"=
+>Contact Support</a> <span aria-hidden=3D"true">&nbsp;|&nbsp;</span>       =
+    <a href=3D"https://qlitn-zgpm.maillist-manage.com/click/115238f9c37503a=
+e6/115238f9c374f0be8" rel=3D"noopener noreferrer" style=3D"color:#ffffff;te=
+xt-decoration:underline;" target=3D"_blank" zcurl_name=3D"l_10">Privacy</a>=
+ <span aria-hidden=3D"true">&nbsp;|&nbsp;</span>           <a href=3D"https=
+://qlitn-zgpm.maillist-manage.com/click/115238f9c37503ae6/115238f9c374f0be9=
+" rel=3D"noopener noreferrer" style=3D"color:#ffffff;text-decoration:underl=
+ine;" target=3D"_blank" zcurl_name=3D"l_11">Terms</a>         </p>         =
+<p style=3D"margin:0 0 8px 0;font-size:11px;line-height:16px;letter-spacing=
+:0.8px;text-transform:uppercase;color:#cdeceb;">Get the official InvestNaij=
+a app</p>         <table align=3D"center" border=3D"0" cellpadding=3D"0" ce=
+llspacing=3D"0" role=3D"presentation" style=3D"font-size:100%;border-collap=
+se:collapse;mso-table-lspace:0pt;mso-table-rspace:0pt;margin:0 auto;"><tbod=
+y><tr>           <td align=3D"center" style=3D"padding:4px 5px;"><a href=3D=
+"https://qlitn-zgpm.maillist-manage.com/click/115238f9c37503ae6/115238f9c37=
+4f0bea" rel=3D"noopener noreferrer" style=3D"display:inline-block;backgroun=
+d-color:#000000;border:1px solid #8a8a8a;border-radius:8px;padding:7px 16px=
+;text-decoration:none;font-family:'Avenir Next',Avenir,'Segoe UI',Helvetica=
+,Arial,sans-serif;color:#ffffff;text-align:left;" target=3D"_blank" zcurl_n=
+ame=3D"l_12"><span style=3D"display:block;font-size:10px;line-height:13px;c=
+olor:#ffffff;">Download on the</span><span style=3D"display:block;font-size=
+:16px;line-height:20px;font-weight:bold;color:#ffffff;">App Store</span></a=
+></td>           <td align=3D"center" style=3D"padding:4px 5px;"><a href=3D=
+"https://qlitn-zgpm.maillist-manage.com/click/115238f9c37503ae6/115238f9c37=
+4f0beb" rel=3D"noopener noreferrer" style=3D"display:inline-block;backgroun=
+d-color:#000000;border:1px solid #8a8a8a;border-radius:8px;padding:7px 16px=
+;text-decoration:none;font-family:'Avenir Next',Avenir,'Segoe UI',Helvetica=
+,Arial,sans-serif;color:#ffffff;text-align:left;" target=3D"_blank" zcurl_n=
+ame=3D"l_13"><span style=3D"display:block;font-size:10px;line-height:13px;c=
+olor:#ffffff;">Get it on</span><span style=3D"display:block;font-size:16px;=
+line-height:20px;font-weight:bold;color:#ffffff;">Google Play</span></a></t=
+d>         </tr></tbody></table>         <table border=3D"0" cellpadding=3D=
+"0" cellspacing=3D"0" role=3D"presentation" style=3D"font-size:100%;border-=
+collapse:collapse;mso-table-lspace:0pt;mso-table-rspace:0pt;margin:22px 0 0=
+ 0;" width=3D"100%">           <tbody><tr>             <td align=3D"center"=
+ style=3D"border-top:1px solid #3d9a9d;padding:16px 0 0 0;font-family:'Aven=
+ir Next',Avenir,'Segoe UI',Helvetica,Arial,sans-serif;font-size:11px;line-h=
+eight:18px;color:#d9efee;">               This email was sent by <a href=3D=
+"mailto:info@investnaija.com" style=3D"color:#ffffff;text-decoration:underl=
+ine;">info@investnaija.com</a> to <span style=3D"color:#ffffff;">njohnsuga@=
+gmail.com</span><br>               Not interested? <a href=3D"https://qlitn=
+-zgpm.maillist-manage.com/ua/optout?od=3D3za9f1d28a447d616cb696896f792e8f65=
+0784f5d4b2b71076d26c01815a3649f3&rd=3D115238f9c37503ae6&sd=3D115238f9c374f2=
+efd&n=3D124296e001f57d" style=3D"color:#ffffff;text-decoration:underline;" =
+zcurl_name=3D"l_15">Unsubscribe</a> <span aria-hidden=3D"true">&nbsp;|&nbsp=
+;</span>               <a href=3D"$[LI:SUBSCRIBERPROFILE]$" style=3D"color:=
+#ffffff;text-decoration:underline;" zcurl_name=3D"l_16">Manage Preferences<=
+/a> <span aria-hidden=3D"true">&nbsp;|&nbsp;</span>               <a href=
+=3D"$[LI:SUBSCRIBERPROFILE]$" style=3D"color:#ffffff;text-decoration:underl=
+ine;" zcurl_name=3D"l_17">Update Profile</a>             </td>           </=
+tr>         </tbody></table>       </td>     </tr>    </tbody></table>     =
+</td> </tr> </tbody></table>  <img style=3D'visibility:hidden' src=3D"https=
+://qlitn-zgpm.maillist-manage.com/click/115238f9c37503ae6/open.gif" alt=3D"=
+" height=3D"1" width=3D"1"/><a style=3D'visibility:hidden' href=3D"https://=
+qlitn-zgpm.maillist-manage.com/click/115238f9c37503ae6/115238f9c37429df9" a=
+lt=3D"" height=3D"1" width=3D"1"/></body></html>
+------=_Part_647235_1752592591.1794241218279--
